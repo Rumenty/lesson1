@@ -11,4 +11,4 @@
 
 Навигация
 
-- [Моё хобби](/beatiufulreadme.md)
+- [beautiuful Lab](/beatiufulreadme.md)
