@@ -4,3 +4,4 @@
 
 - [Markdown](/Markdown.md)
 - [Основы редактирования текста](/Text.md)
+- [Mermaid](/Mermaid.md)
