@@ -1,4 +1,4 @@
-# Концпекты по Информационным технологиям
+# Конспекты по Информационным технологиям
 
 Навигация
 
@@ -12,4 +12,4 @@
 
 Навигация
 
-- [beautiuful Lab](/beatiufulreadme.md)
+- [Beautiuful Lab](/beatiufulreadme.md)
